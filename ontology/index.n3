@@ -1,0 +1,6 @@
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/showground-caretaker-gatehouse> a poiesis:EngineeredArtefact ;
+    dct:title "Showground caretaker gatehouse" ;
+    poiesis:primaryArtefact <https://qualia.poiesis.org/entities/showground-caretaker-gatehouse#artefact> .
